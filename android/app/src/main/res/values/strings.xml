@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Migration</string>
+    <string name="title_activity_main">Migration</string>
+    <string name="package_name">com.jonahsapp.migration</string>
+    <string name="custom_url_scheme">com.jonahsapp.migration</string>
+</resources>

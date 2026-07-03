@@ -1,0 +1,11 @@
+{
+  "appId": "com.jonahsapp.migration",
+  "appName": "Migration",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#000000"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

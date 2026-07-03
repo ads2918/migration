@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportHeight="108"
+    android:viewportWidth="108">
+
+    <!-- Wing primaries - dark grey, fits within safe zone 18-90 -->
+    <path android:fillColor="#555555"
+        android:pathData="M28,60 C38,48 54,36 78,32 C70,40 52,52 28,60 Z"/>
+
+    <!-- Wing secondaries - medium grey -->
+    <path android:fillColor="#909090"
+        android:pathData="M28,60 C36,50 52,40 72,36 C65,44 48,54 28,60 Z"/>
+
+    <!-- Wing coverts - light grey -->
+    <path android:fillColor="#C0C0C0"
+        android:pathData="M28,60 C34,52 48,44 66,41 C60,48 44,55 28,60 Z"/>
+
+    <!-- Forked tail -->
+    <path android:fillColor="#D0D0D0"
+        android:pathData="M24,62 L20,54 L24,60 L20,70 Z"/>
+
+    <!-- Body - white -->
+    <path android:fillColor="#F4F4F4"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="1.2"
+        android:pathData="M22,62 C24,53 38,48 58,51 C66,53 72,58 70,64 C65,70 38,72 24,68 Z"/>
+
+    <!-- Belly shadow -->
+    <path android:fillColor="#C8C8C8"
+        android:pathData="M28,68 C42,73 62,72 68,66 C58,70 40,71 28,68 Z"/>
+
+    <!-- Head - white, kept within safe zone (max x=86) -->
+    <path android:fillColor="#F4F4F4"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="1.2"
+        android:pathData="M64,56 C64,50.48 67.58,46 72,46 C76.42,46 80,50.48 80,56 C80,61.52 76.42,66 72,66 C67.58,66 64,61.52 64,56 Z"/>
+
+    <!-- Black cap (top half of head) -->
+    <path android:fillColor="#111111"
+        android:pathData="M64,56 C64,50.48 67.58,46 72,46 C76.42,46 80,50.48 80,56 Z"/>
+
+    <!-- Beak - red, tip at x=88 (within safe zone) -->
+    <path android:fillColor="#EE3300"
+        android:strokeColor="#AA2200"
+        android:strokeWidth="0.8"
+        android:pathData="M79,53 L88,56 L79,59 Z"/>
+
+    <!-- Eye - dark -->
+    <path android:fillColor="#111111"
+        android:pathData="M72.5,54 C72.5,52.34 73.84,51 75.5,51 C77.16,51 78.5,52.34 78.5,54 C78.5,55.66 77.16,57 75.5,57 C73.84,57 72.5,55.66 72.5,54 Z"/>
+
+    <!-- Eye highlight -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M75,52 C75,51.17 75.67,50.5 76.5,50.5 C77.33,50.5 78,51.17 78,52 C78,52.83 77.33,53.5 76.5,53.5 C75.67,53.5 75,52.83 75,52 Z"/>
+
+</vector>
